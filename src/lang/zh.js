@@ -102,7 +102,7 @@ export default {
         enterWalletAddress: "钱包地址",
         enterWalletAddressPrompt: "一行输入一个地址",
         inquireResult: "查询结果",
-        list: ["钱包地址", "代币", "余额"],
+        list: ["钱包地址", "代币", "余额","精度"],
         bntCheckBalance: "查询余额",
         btnExportExcel: "下载 Excel",
         exportExcelPrompt: "你当前还没有查询余额，请查询余额后再进行下载表格",

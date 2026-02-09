@@ -102,7 +102,7 @@ export default {
         enterWalletAddress: "Wallet",
         enterWalletAddressPrompt: "One address per line",
         inquireResult: "Result",
-        list: ["Wallet", "Token", "Balance"],
+        list: ["Wallet", "Token", "Balance","Decimals"],
         bntCheckBalance: "Get Balance",
         btnExportExcel: "Download Excel",
         exportExcelPrompt: "No balance data",
